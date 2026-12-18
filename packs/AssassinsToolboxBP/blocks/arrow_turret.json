@@ -1,0 +1,57 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "atb:arrow_turret",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.atb_turret",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "atb_turret_side",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "atb_turret_side",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -7,
+          0,
+          -7
+        ],
+        "size": [
+          14,
+          15,
+          14
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -7,
+          0,
+          -7
+        ],
+        "size": [
+          14,
+          15,
+          14
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1
+      },
+      "minecraft:display_name": "tile.atb:arrow_turret.name",
+      "minecraft:map_color": "#5a5a60",
+      "minecraft:light_dampening": 0
+    }
+  }
+}

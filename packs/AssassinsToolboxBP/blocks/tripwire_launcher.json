@@ -1,0 +1,252 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "atb:tripwire_launcher",
+      "menu_category": {
+        "category": "items"
+      },
+      "states": {
+        "atb:skin": {
+          "values": {
+            "min": 0,
+            "max": 11
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "atb_tripwire_launcher",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "atb_tripwire_launcher",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:collision_box": true,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:display_name": "tile.atb:tripwire_launcher.name",
+      "minecraft:map_color": "#5a5a60"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('atb:skin') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_stone_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_stone_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_stone_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('atb:skin') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_cobblestone_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_cobblestone_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_cobblestone_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('atb:skin') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_dirt_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_dirt_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_dirt_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('atb:skin') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_grass_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_grass_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_grass_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('atb:skin') == 5",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_sand_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_sand_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_sand_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('atb:skin') == 6",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_oak_planks_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_oak_planks_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_oak_planks_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('atb:skin') == 7",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_spruce_planks_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_spruce_planks_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_spruce_planks_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('atb:skin') == 8",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_stone_bricks_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_stone_bricks_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_stone_bricks_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('atb:skin') == 9",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_deepslate_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_deepslate_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_deepslate_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('atb:skin') == 10",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_sandstone_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_sandstone_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_sandstone_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('atb:skin') == 11",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "atb_skin_gravel_side",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "atb_skin_gravel_top",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "atb_skin_gravel_side",
+              "render_method": "opaque"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

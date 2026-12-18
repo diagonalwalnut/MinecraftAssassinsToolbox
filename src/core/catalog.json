@@ -1,0 +1,36 @@
+{
+  "skins": [
+    { "name": "plain", "blocks": [] },
+    { "name": "stone", "top": "textures/blocks/stone", "side": "textures/blocks/stone", "blocks": ["minecraft:stone", "minecraft:andesite", "minecraft:smooth_stone"] },
+    { "name": "cobblestone", "top": "textures/blocks/cobblestone", "side": "textures/blocks/cobblestone", "blocks": ["minecraft:cobblestone", "minecraft:mossy_cobblestone"] },
+    { "name": "dirt", "top": "textures/blocks/dirt", "side": "textures/blocks/dirt", "blocks": ["minecraft:dirt", "minecraft:coarse_dirt", "minecraft:rooted_dirt", "minecraft:farmland", "minecraft:dirt_path", "minecraft:grass_path", "minecraft:podzol"] },
+    { "name": "grass", "top": "textures/blocks/grass_carried", "side": "textures/blocks/grass_side_carried", "blocks": ["minecraft:grass_block", "minecraft:grass"] },
+    { "name": "sand", "top": "textures/blocks/sand", "side": "textures/blocks/sand", "blocks": ["minecraft:sand"] },
+    { "name": "oak_planks", "top": "textures/blocks/planks_oak", "side": "textures/blocks/planks_oak", "blocks": ["minecraft:oak_planks", "minecraft:birch_planks", "minecraft:jungle_planks"] },
+    { "name": "spruce_planks", "top": "textures/blocks/planks_spruce", "side": "textures/blocks/planks_spruce", "blocks": ["minecraft:spruce_planks", "minecraft:dark_oak_planks", "minecraft:acacia_planks", "minecraft:mangrove_planks", "minecraft:cherry_planks"] },
+    { "name": "stone_bricks", "top": "textures/blocks/stonebrick", "side": "textures/blocks/stonebrick", "blocks": ["minecraft:stone_bricks", "minecraft:stonebrick", "minecraft:mossy_stone_bricks", "minecraft:cracked_stone_bricks"] },
+    { "name": "deepslate", "top": "textures/blocks/deepslate/deepslate_top", "side": "textures/blocks/deepslate/deepslate", "blocks": ["minecraft:deepslate", "minecraft:cobbled_deepslate", "minecraft:tuff"] },
+    { "name": "sandstone", "top": "textures/blocks/sandstone_top", "side": "textures/blocks/sandstone_normal", "blocks": ["minecraft:sandstone", "minecraft:smooth_sandstone", "minecraft:cut_sandstone"] },
+    { "name": "gravel", "top": "textures/blocks/gravel", "side": "textures/blocks/gravel", "blocks": ["minecraft:gravel"] }
+  ],
+  "traps": [
+    { "id": "landmine", "name": "Landmine", "kind": "plate", "shape": "plate", "skin": true },
+    { "id": "launch_plate", "name": "Launch Plate", "kind": "plate", "shape": "plate", "skin": true },
+    { "id": "arrow_plate", "name": "Arrow Plate", "kind": "plate", "shape": "plate", "skin": true },
+    { "id": "poison_plate", "name": "Poison Dart Plate", "kind": "plate", "shape": "plate", "skin": true },
+    { "id": "crusher_plate", "name": "Crusher Plate", "kind": "plate", "shape": "plate", "skin": true },
+    { "id": "flame_plate", "name": "Flame Jet Plate", "kind": "plate", "shape": "plate", "skin": true },
+    { "id": "flood_plate", "name": "Flood Plate", "kind": "plate", "shape": "plate", "skin": true },
+    { "id": "smoke_plate", "name": "Smoke Trap Plate", "kind": "plate", "shape": "plate", "skin": true },
+    { "id": "bear_trap", "name": "Bear Trap", "kind": "plate", "shape": "bear_trap", "skin": false },
+    { "id": "spikes", "name": "Spikes", "kind": "plate", "shape": "spikes", "skin": false },
+    { "id": "caltrops", "name": "Caltrops", "kind": "plate", "shape": "caltrops", "skin": false },
+    { "id": "false_floor", "name": "False Floor", "kind": "floor", "shape": "full", "skin": true },
+    { "id": "tripwire_launcher", "name": "Launch Tripwire Post", "kind": "beam", "shape": "full", "skin": true },
+    { "id": "tripwire_snare", "name": "Snare Tripwire Post", "kind": "beam", "shape": "full", "skin": true },
+    { "id": "dart_launcher", "name": "Dart Launcher", "kind": "device", "shape": "full", "skin": true },
+    { "id": "arrow_turret", "name": "Arrow Turret", "kind": "device", "shape": "turret", "skin": false },
+    { "id": "alarm", "name": "Alarm Block", "kind": "device", "shape": "full", "skin": true },
+    { "id": "decoy_chest", "name": "Decoy Chest", "kind": "device", "shape": "chest", "skin": false }
+  ]
+}
