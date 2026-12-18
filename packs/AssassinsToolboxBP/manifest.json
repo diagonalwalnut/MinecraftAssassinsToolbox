@@ -1,0 +1,58 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Assassin's Toolbox (Behavior)",
+    "description": "Version 0.1.0. Traps, assassin tools and home defense. Requires the Assassin's Toolbox resource pack.",
+    "uuid": "1fde4cb6-d7b4-46fc-afd1-77655029ded3",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "1e58d6a4-6071-413a-8356-24b471ad7fa8",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "713793f5-5f5f-49a1-938d-1134cc39bd96",
+      "entry": "scripts/main.js",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.4.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "553554e4-2d9b-4ade-b22f-94ffc009e8c7",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

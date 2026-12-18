@@ -1,0 +1,61 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "atb:landmine": {
+    "sound": "stone"
+  },
+  "atb:launch_plate": {
+    "sound": "stone"
+  },
+  "atb:arrow_plate": {
+    "sound": "stone"
+  },
+  "atb:poison_plate": {
+    "sound": "stone"
+  },
+  "atb:crusher_plate": {
+    "sound": "stone"
+  },
+  "atb:flame_plate": {
+    "sound": "stone"
+  },
+  "atb:flood_plate": {
+    "sound": "stone"
+  },
+  "atb:smoke_plate": {
+    "sound": "stone"
+  },
+  "atb:bear_trap": {
+    "sound": "metal"
+  },
+  "atb:spikes": {
+    "sound": "metal"
+  },
+  "atb:caltrops": {
+    "sound": "metal"
+  },
+  "atb:false_floor": {
+    "sound": "stone"
+  },
+  "atb:tripwire_launcher": {
+    "sound": "stone"
+  },
+  "atb:tripwire_snare": {
+    "sound": "stone"
+  },
+  "atb:dart_launcher": {
+    "sound": "stone"
+  },
+  "atb:arrow_turret": {
+    "sound": "metal"
+  },
+  "atb:alarm": {
+    "sound": "stone"
+  },
+  "atb:decoy_chest": {
+    "sound": "wood"
+  }
+}

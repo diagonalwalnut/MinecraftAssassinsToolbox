@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Assassin's Toolbox (Resources)",
+    "description": "Version 0.1.0. Textures and models for the Assassin's Toolbox add-on.",
+    "uuid": "553554e4-2d9b-4ade-b22f-94ffc009e8c7",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "8fb1cc82-a806-4d43-bb18-af8eaa176cac",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

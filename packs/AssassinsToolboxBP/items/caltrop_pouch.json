@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "atb:caltrop_pouch",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "atb_caltrop_pouch"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "item.atb:caltrop_pouch.name"
+      },
+      "minecraft:max_stack_size": 16,
+      "minecraft:throwable": {
+        "do_swing_animation": true,
+        "launch_power_scale": 1,
+        "max_launch_power": 1
+      },
+      "minecraft:projectile": {
+        "projectile_entity": "atb:caltrops_thrown",
+        "minimum_critical_power": 1
+      }
+    }
+  }
+}

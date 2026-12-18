@@ -1,0 +1,33 @@
+{
+  "resource_pack_name": "assassinstoolbox",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "atb_smoke_bomb": {
+      "textures": "textures/items/atb/smoke_bomb"
+    },
+    "atb_throwing_knife": {
+      "textures": "textures/items/atb/throwing_knife"
+    },
+    "atb_caltrop_pouch": {
+      "textures": "textures/items/atb/caltrop_pouch"
+    },
+    "atb_grappling_hook": {
+      "textures": "textures/items/atb/grappling_hook"
+    },
+    "atb_poison_vial": {
+      "textures": "textures/items/atb/poison_vial"
+    },
+    "atb_hidden_blade": {
+      "textures": "textures/items/atb/hidden_blade"
+    },
+    "atb_disguise_cloak": {
+      "textures": "textures/items/atb/disguise_cloak"
+    },
+    "atb_disarm_kit": {
+      "textures": "textures/items/atb/disarm_kit"
+    },
+    "atb_trust_ledger": {
+      "textures": "textures/items/atb/trust_ledger"
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "resource_pack_name": "assassinstoolbox",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "atb_skin_stone_top": {
+      "textures": "textures/blocks/stone"
+    },
+    "atb_skin_stone_side": {
+      "textures": "textures/blocks/stone"
+    },
+    "atb_skin_cobblestone_top": {
+      "textures": "textures/blocks/cobblestone"
+    },
+    "atb_skin_cobblestone_side": {
+      "textures": "textures/blocks/cobblestone"
+    },
+    "atb_skin_dirt_top": {
+      "textures": "textures/blocks/dirt"
+    },
+    "atb_skin_dirt_side": {
+      "textures": "textures/blocks/dirt"
+    },
+    "atb_skin_grass_top": {
+      "textures": "textures/blocks/grass_carried"
+    },
+    "atb_skin_grass_side": {
+      "textures": "textures/blocks/grass_side_carried"
+    },
+    "atb_skin_sand_top": {
+      "textures": "textures/blocks/sand"
+    },
+    "atb_skin_sand_side": {
+      "textures": "textures/blocks/sand"
+    },
+    "atb_skin_oak_planks_top": {
+      "textures": "textures/blocks/planks_oak"
+    },
+    "atb_skin_oak_planks_side": {
+      "textures": "textures/blocks/planks_oak"
+    },
+    "atb_skin_spruce_planks_top": {
+      "textures": "textures/blocks/planks_spruce"
+    },
+    "atb_skin_spruce_planks_side": {
+      "textures": "textures/blocks/planks_spruce"
+    },
+    "atb_skin_stone_bricks_top": {
+      "textures": "textures/blocks/stonebrick"
+    },
+    "atb_skin_stone_bricks_side": {
+      "textures": "textures/blocks/stonebrick"
+    },
+    "atb_skin_deepslate_top": {
+      "textures": "textures/blocks/deepslate/deepslate_top"
+    },
+    "atb_skin_deepslate_side": {
+      "textures": "textures/blocks/deepslate/deepslate"
+    },
+    "atb_skin_sandstone_top": {
+      "textures": "textures/blocks/sandstone_top"
+    },
+    "atb_skin_sandstone_side": {
+      "textures": "textures/blocks/sandstone_normal"
+    },
+    "atb_skin_gravel_top": {
+      "textures": "textures/blocks/gravel"
+    },
+    "atb_skin_gravel_side": {
+      "textures": "textures/blocks/gravel"
+    },
+    "atb_landmine": {
+      "textures": "textures/blocks/atb/landmine"
+    },
+    "atb_launch_plate": {
+      "textures": "textures/blocks/atb/launch_plate"
+    },
+    "atb_arrow_plate": {
+      "textures": "textures/blocks/atb/arrow_plate"
+    },
+    "atb_poison_plate": {
+      "textures": "textures/blocks/atb/poison_plate"
+    },
+    "atb_crusher_plate": {
+      "textures": "textures/blocks/atb/crusher_plate"
+    },
+    "atb_flame_plate": {
+      "textures": "textures/blocks/atb/flame_plate"
+    },
+    "atb_flood_plate": {
+      "textures": "textures/blocks/atb/flood_plate"
+    },
+    "atb_smoke_plate": {
+      "textures": "textures/blocks/atb/smoke_plate"
+    },
+    "atb_false_floor": {
+      "textures": "textures/blocks/atb/false_floor"
+    },
+    "atb_tripwire_launcher": {
+      "textures": "textures/blocks/atb/tripwire_launcher"
+    },
+    "atb_tripwire_snare": {
+      "textures": "textures/blocks/atb/tripwire_snare"
+    },
+    "atb_dart_launcher": {
+      "textures": "textures/blocks/atb/dart_launcher"
+    },
+    "atb_alarm": {
+      "textures": "textures/blocks/atb/alarm"
+    },
+    "atb_turret_side": {
+      "textures": "textures/blocks/atb/turret_side"
+    },
+    "atb_decoy_chest": {
+      "textures": "textures/blocks/atb/decoy_chest"
+    },
+    "atb_iron": {
+      "textures": "textures/blocks/atb/iron"
+    },
+    "atb_caltrops": {
+      "textures": "textures/blocks/atb/caltrops"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "atb:arrow_turret"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " O ",
+      "CDC",
+      "CRC"
+    ],
+    "key": {
+      "O": {
+        "item": "minecraft:observer"
+      },
+      "C": {
+        "item": "minecraft:cobblestone"
+      },
+      "D": {
+        "item": "minecraft:dispenser"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "item": "atb:arrow_turret",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "context": "AlwaysUnlocked"
+      }
+    ]
+  }
+}
