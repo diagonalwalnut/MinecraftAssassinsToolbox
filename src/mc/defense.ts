@@ -1,4 +1,4 @@
-// Placing and breaking traps, camouflage, the disarm kit, the decoy chest and the alarm switch.
+// Placing and breaking traps, camouflage, the disarm kit, the decoy chest, and the alarm switch.
 import { Block, ItemStack, Player, system, world } from "@minecraft/server";
 import { NS, SKIN_NAMES, skinFor, trapDef } from "../core/catalog";
 import { centre, dirFromVector, OPPOSITE } from "../core/geometry";

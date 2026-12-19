@@ -1,5 +1,5 @@
 pack.name=Assassin's Toolbox
-pack.description=Traps, assassin tools and home defense.
+pack.description=Traps, assassin tools, and home defense.
 tile.atb:landmine.name=Landmine
 tile.atb:launch_plate.name=Launch Plate
 tile.atb:arrow_plate.name=Arrow Plate

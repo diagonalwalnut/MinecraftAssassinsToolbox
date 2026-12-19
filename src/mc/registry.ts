@@ -96,7 +96,7 @@ export function trapsNear(dim: string, at: Pos, radius: number, id?: string): Pl
 }
 
 /**
- * Checks the block is still there (it may have been removed by an explosion, a piston or a
+ * Checks the block is still there (it may have been removed by an explosion, a piston, or a
  * command). Forgets the trap if not. Returns undefined when the chunk isn't loaded.
  */
 export function stillThere(t: PlacedTrap): boolean | undefined {

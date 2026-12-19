@@ -60,7 +60,7 @@ function addTrust(owner: Player, other: Player): void {
   if (other.id === owner.id) return tell(owner, "Your traps already ignore you.");
   if (trust(lists, owner.id, { id: other.id, name: other.name })) {
     save();
-    tell(owner, `§a${other.name} is now trusted.§r Your traps, turrets and alarms will ignore them.`);
+    tell(owner, `§a${other.name} is now trusted.§r Your traps, turrets, and alarms will ignore them.`);
     tell(other, `${owner.name} trusts you now. Their traps won't go off on you.`);
   } else tell(owner, `${other.name} is already trusted.`);
 }
@@ -90,7 +90,7 @@ export function openLedger(owner: Player): void {
     .title("Trust Ledger")
     .body(
       rows.length
-        ? "Your traps, turrets and alarms ignore trusted players. Tap a name to change it."
+        ? "Your traps, turrets, and alarms ignore trusted players. Tap a name to change it."
         : "Nobody else is online. Trusted players who are offline will show here too.",
     );
   for (const r of rows) form.button(`${r.trusted ? "§2Trusted" : "§4Not trusted"}§r  ${r.name}${r.player ? "" : " §7(offline)"}`);
@@ -114,7 +114,7 @@ export function registerTrustCommands(ev: StartupEvent): void {
   reg.registerCommand(
     {
       name: "atb:trust",
-      description: "Your traps, turrets and alarms will ignore this player",
+      description: "Your traps, turrets, and alarms will ignore this player",
       permissionLevel: CommandPermissionLevel.Any,
       mandatoryParameters: [{ name: "player", type: CustomCommandParamType.PlayerSelector }],
     },
@@ -151,7 +151,7 @@ export function registerTrustCommands(ev: StartupEvent): void {
       system.run(() => {
         const on = !owner.getDynamicProperty(SELF_TEST);
         owner.setDynamicProperty(SELF_TEST, on || undefined);
-        tell(owner, on ? "§eSelf-test on:§r your own traps, turrets and alarms now go off on you." : "Self-test off: your traps ignore you again.");
+        tell(owner, on ? "§eSelf-test on:§r your own traps, turrets, and alarms now go off on you." : "Self-test off: your traps ignore you again.");
       });
       return { status: CustomCommandStatus.Success };
     },

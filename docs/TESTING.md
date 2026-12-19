@@ -4,7 +4,7 @@ Import `AssassinsToolbox_vX.Y.Z.mcaddon` (from `releases/`, `npm run package`, o
 
 ## Placing and camouflage
 - [ ] Every trap and tool shows up in the Creative inventory with its name and icon.
-- [ ] Place a plate on grass, stone and planks: it takes that look. On an odd block (diamond) it keeps its own symbol.
+- [ ] Place a plate on grass, stone, and planks: it takes that look. On an odd block (diamond) it keeps its own symbol.
 - [ ] Use a stone block on a placed plate: it turns to stone and you keep the stone in your hand. A stick shows the trap's own texture.
 - [ ] The action bar says "<Trap> armed" when you place one.
 

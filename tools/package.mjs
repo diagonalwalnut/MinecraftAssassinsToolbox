@@ -2,7 +2,7 @@
 //
 // Bump VERSION before every release so Minecraft sees a newer pack version. In-game pack names
 // stay fixed (a changed name makes Minecraft treat it as a different add-on); the version shows in
-// the manifest version, the pack description and the download file names.
+// the manifest version, the pack description, and the download file names.
 //
 // Writes to dist/ (and, with --release, also copies into releases/ for committing):
 //   AssassinsToolbox_vX.Y.Z.mcaddon      both packs, double-click to import
@@ -16,7 +16,7 @@ const PACKS = { BP: "packs/AssassinsToolboxBP", RP: "packs/AssassinsToolboxRP" }
 const FOLDERS = { BP: "AssassinsToolbox_BP", RP: "AssassinsToolbox_RP" };
 const NAMES = { BP: "Assassin's Toolbox (Behavior)", RP: "Assassin's Toolbox (Resources)" };
 const DESCRIPTIONS = {
-  BP: "Traps, assassin tools and home defense. Requires the Assassin's Toolbox resource pack.",
+  BP: "Traps, assassin tools, and home defense. Requires the Assassin's Toolbox resource pack.",
   RP: "Textures and models for the Assassin's Toolbox add-on.",
 };
 
