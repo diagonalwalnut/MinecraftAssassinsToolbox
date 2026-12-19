@@ -23,7 +23,7 @@ Plates are thin, sit on the floor, and go off when an intruder or a hostile mob 
 | **Crusher Plate** | Gravel drops from the ceiling and crushes them (9 damage, slowness). | plate + 2 gravel + iron ingot |
 | **Flame Jet Plate** | Sets them on fire and lights the floor around them. | plate + flint and steel + coal |
 | **Flood Plate** | Fills the room with water for 10 seconds (just around them if they're outdoors). | plate + water bucket |
-| **Smoke Trap Plate** | Blindness, darkness and slowness for everyone hostile within 5 blocks. | plate + gunpowder + coal |
+| **Smoke Trap Plate** | Blindness, darkness, and slowness for everyone hostile within 5 blocks. | plate + gunpowder + coal |
 | **Bear Trap** | Snaps shut: 4 damage and holds them in place for 3 seconds. Visible. | shaped: iron ingots around a string |
 | **Spikes** | Hurts anything standing in them. Put them at the bottom of a pit. | shaped: 3 iron, 3 stone (makes 2) |
 | **Caltrops** | Small damage and heavy slowness while they walk through. Also thrown from a Caltrop Pouch. | Caltrop Pouch |
@@ -37,10 +37,10 @@ Trap arrows vanish when they land, so turrets can't be farmed for arrows.
 
 ## Home defense
 
-- **Owner and trust list.** Traps, turrets and alarms ignore the player who placed them and anyone on that player's trust list. Use the **Trust Ledger** (book + gold ingot) to tap names on and off the list, or the commands `/atb:trust <player>`, `/atb:untrust <player>` and `/atb:trusted`. Trust is one-way: trusting a friend doesn't make their traps safe for you.
+- **Owner and trust list.** Traps, turrets, and alarms ignore the player who placed them and anyone on that player's trust list. Use the **Trust Ledger** (book + gold ingot) to tap names on and off the list, or the commands `/atb:trust <player>`, `/atb:untrust <player>` and `/atb:trusted`. Trust is one-way: trusting a friend doesn't make their traps safe for you.
 - **Alarm Block.** Rings and sends you and your trusted friends a chat alert when an intruder comes within 10 blocks. Tap it with an empty hand to switch between players only and players plus hostile mobs. (note block + observer)
 - **Decoy Chest.** Looks like loot. When anyone else opens it, it explodes, or in ambush mode it releases zombies and silverfish. Sneak and use it to switch modes. (chest + TNT)
-- **Camouflage.** Plates, false floors, tripwire posts, dart launchers and alarms take on the look of the block they sit on or next to: stone, cobblestone, dirt, grass, sand, oak or spruce planks, stone bricks, deepslate, sandstone or gravel. To change it, use one of those blocks on your trap. Use a stick to show the trap's own texture again.
+- **Camouflage.** Plates, false floors, tripwire posts, dart launchers, and alarms take on the look of the block they sit on or next to: stone, cobblestone, dirt, grass, sand, oak or spruce planks, stone bricks, deepslate, sandstone, or gravel. To change it, use one of those blocks on your trap. Use a stick to show the trap's own texture again.
 - **Disarm Kit.** Use it on someone else's trap to defuse it and keep it. It works 60% of the time, or 85% if you're sneaking; otherwise the trap goes off on you. Sneak while holding it to see traps and tripwires within 8 blocks. On your own traps it just picks them up. Mining someone else's trap without a kit has a 50% chance to set it off. (shears + stick + string)
 
 ## Assassin tools
@@ -55,7 +55,7 @@ Trap arrows vanish when they land, so turrets can't be farmed for arrows.
 
 ## Testing on your own
 
-Your traps ignore you, so in single player use a zombie, or run `/atb:selftest` to let your own traps, turrets and alarms go off on you. Run it again to turn it off. See [docs/TESTING.md](docs/TESTING.md) for the in-game test list.
+Your traps ignore you, so in single player use a zombie, or run `/atb:selftest` to let your own traps, turrets, and alarms go off on you. Run it again to turn it off. See [docs/TESTING.md](docs/TESTING.md) for the in-game test list.
 
 ## Versioning and releases
 
@@ -69,13 +69,13 @@ Requires Node 22.
 
 ```
 npm install
-npm test            # unit tests for the geometry, trust and tool rules
+npm test            # unit tests for the geometry, trust, and tool rules
 npm run typecheck
-npm run gen         # regenerate block/item/entity/recipe JSON, textures and language files (output is committed)
+npm run gen         # regenerate block/item/entity/recipe JSON, textures, and language files (output is committed)
 npm run package     # stamps VERSION into the manifests and builds dist/AssassinsToolbox_vX.Y.Z.mcaddon (+ .mcpack files)
 npm run release     # same, and copies the files into releases/ for committing
 ```
 
 - `src/core/` is pure logic with no Minecraft imports. `src/core/catalog.json` lists every trap and camouflage skin, and is read by both the script and the asset generator.
-- `src/mc/` is the Minecraft side: `registry.ts` (who owns which trap), `scanner.ts` (noticing people on plates, tripwires, near turrets and alarms), `effects.ts` (what each trap does), `defense.ts` (placing, camouflage, disarming, decoys), `tools.ts` (assassin tools) and `trust.ts` (trust lists, ledger and commands).
+- `src/mc/` is the Minecraft side: `registry.ts` (who owns which trap), `scanner.ts` (noticing people on plates and tripwires, and near turrets and alarms), `effects.ts` (what each trap does), `defense.ts` (placing, camouflage, disarming, decoys), `tools.ts` (assassin tools), and `trust.ts` (trust lists, ledger, and commands).
 - Only stable `@minecraft/server` and `@minecraft/server-ui` APIs are used, so no experiments are needed.

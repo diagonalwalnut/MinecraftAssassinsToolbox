@@ -131,7 +131,7 @@ export function startScanner(): void {
   rebuild();
   system.runInterval(rebuild, 20);
 
-  // Plates, floors and tripwires: every 2 ticks for players, every 4 for mobs.
+  // Plates, floors, and tripwires: every 2 ticks for players, every 4 for mobs.
   let tick = 0;
   system.runInterval(() => {
     tick++;

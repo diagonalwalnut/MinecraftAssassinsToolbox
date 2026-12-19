@@ -1,4 +1,4 @@
-// Generates the block, item, entity and recipe definitions, the textures and the language files.
+// Generates the block, item, entity and recipe definitions, the textures, and the language files.
 // Run with `npm run gen`. Output is committed so the packs work without running this.
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -837,7 +837,7 @@ write(join(RP, "textures/item_texture.json"), { resource_pack_name: "assassinsto
 
 const packLang = (desc) => [`pack.name=Assassin's Toolbox`, `pack.description=${desc}`];
 write(join(RP, "texts/en_US.lang"), [...packLang("Textures and models for the Assassin's Toolbox add-on."), ...lang].join("\n") + "\n");
-write(join(BP, "texts/en_US.lang"), [...packLang("Traps, assassin tools and home defense."), ...lang].join("\n") + "\n");
+write(join(BP, "texts/en_US.lang"), [...packLang("Traps, assassin tools, and home defense."), ...lang].join("\n") + "\n");
 write(join(RP, "texts/languages.json"), ["en_US"]);
 write(join(BP, "texts/languages.json"), ["en_US"]);
 
